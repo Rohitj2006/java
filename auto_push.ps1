@@ -1,0 +1,56 @@
+$ErrorActionPreference = "Stop"
+
+$repo = git rev-parse --show-toplevel
+if ($LASTEXITCODE -ne 0) {
+    throw "This folder is not a Git repository."
+}
+
+Set-Location $repo
+$gitDir = git rev-parse --git-dir
+$logFile = Join-Path $gitDir "auto-save.log"
+
+function Write-Log {
+    param([string]$Message)
+    $timestamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    Add-Content -LiteralPath $logFile -Value "[$timestamp] $Message"
+}
+
+try {
+    git add --all
+    if ($LASTEXITCODE -ne 0) {
+        throw "git add failed."
+    }
+
+    git diff --cached --quiet
+    if ($LASTEXITCODE -eq 1) {
+        $stamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+        git commit -m "Auto-save $stamp"
+        if ($LASTEXITCODE -ne 0) {
+            throw "git commit failed."
+        }
+    }
+
+    git fetch origin
+    if ($LASTEXITCODE -ne 0) {
+        throw "git fetch failed."
+    }
+
+    git rev-parse --verify refs/remotes/origin/main *> $null
+    if ($LASTEXITCODE -eq 0) {
+        git pull --rebase origin main
+        if ($LASTEXITCODE -ne 0) {
+            throw "git pull --rebase failed."
+        }
+    }
+
+    git push -u origin main
+    if ($LASTEXITCODE -ne 0) {
+        throw "git push failed."
+    }
+
+    Write-Log "Autosave completed."
+}
+catch {
+    Write-Log "ERROR: $($_.Exception.Message)"
+    throw
+}
