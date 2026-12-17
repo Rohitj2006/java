@@ -2,7 +2,8 @@ param([switch]$Loop)
 
 $ErrorActionPreference = "Stop"
 
-$repo = git rev-parse --show-toplevel
+$scriptRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
+$repo = git -C $scriptRoot rev-parse --show-toplevel
 if ($LASTEXITCODE -ne 0) {
     throw "This folder is not a Git repository."
 }
@@ -34,7 +35,15 @@ while ($true) {
                 throw "git commit failed."
             }
         }
+    }
+    catch {
+        Write-Log "ERROR: $($_.Exception.Message)"
+        if (-not $Loop) {
+            throw
+        }
+    }
 
+    try {
         git fetch origin
         if ($LASTEXITCODE -ne 0) {
             throw "git fetch failed."
@@ -53,13 +62,10 @@ while ($true) {
             throw "git push failed."
         }
 
-        Write-Log "Autosave completed."
+        Write-Log "GitHub sync completed."
     }
     catch {
-        Write-Log "ERROR: $($_.Exception.Message)"
-        if (-not $Loop) {
-            throw
-        }
+        Write-Log "OFFLINE_OR_SYNC_ERROR: $($_.Exception.Message)"
     }
 
     if (-not $Loop) {

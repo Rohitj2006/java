@@ -10,21 +10,9 @@
         "-ExecutionPolicy",
         "Bypass",
         "-File",
-        "${workspaceFolder}\\auto_push.ps1",
-        "-Loop"
+        "${workspaceFolder}\\auto_push.ps1"
       ],
-      "isBackground": true,
-      "problemMatcher": {
-        "owner": "java-autosave",
-        "pattern": {
-          "regexp": "^$"
-        },
-        "background": {
-          "activeOnStart": true,
-          "beginsPattern": "^AUTO_SAVE_STARTED$",
-          "endsPattern": "^AUTO_SAVE_READY$"
-        }
-      },
+      "problemMatcher": [],
       "runOptions": {
         "runOn": "folderOpen"
       }
