@@ -1,3 +1,5 @@
+param([switch]$Loop)
+
 $ErrorActionPreference = "Stop"
 
 $repo = git rev-parse --show-toplevel
@@ -15,42 +17,55 @@ function Write-Log {
     Add-Content -LiteralPath $logFile -Value "[$timestamp] $Message"
 }
 
-try {
-    git add --all
-    if ($LASTEXITCODE -ne 0) {
-        throw "git add failed."
-    }
+Write-Output "AUTO_SAVE_STARTED"
 
-    git diff --cached --quiet
-    if ($LASTEXITCODE -eq 1) {
-        $stamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
-        git commit -m "Auto-save $stamp"
+while ($true) {
+    try {
+        git add --all
         if ($LASTEXITCODE -ne 0) {
-            throw "git commit failed."
+            throw "git add failed."
+        }
+
+        git diff --cached --quiet
+        if ($LASTEXITCODE -eq 1) {
+            $stamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+            git commit -m "Auto-save $stamp"
+            if ($LASTEXITCODE -ne 0) {
+                throw "git commit failed."
+            }
+        }
+
+        git fetch origin
+        if ($LASTEXITCODE -ne 0) {
+            throw "git fetch failed."
+        }
+
+        git rev-parse --verify refs/remotes/origin/main *> $null
+        if ($LASTEXITCODE -eq 0) {
+            git pull --rebase origin main
+            if ($LASTEXITCODE -ne 0) {
+                throw "git pull --rebase failed."
+            }
+        }
+
+        git push -u origin main
+        if ($LASTEXITCODE -ne 0) {
+            throw "git push failed."
+        }
+
+        Write-Log "Autosave completed."
+    }
+    catch {
+        Write-Log "ERROR: $($_.Exception.Message)"
+        if (-not $Loop) {
+            throw
         }
     }
 
-    git fetch origin
-    if ($LASTEXITCODE -ne 0) {
-        throw "git fetch failed."
+    if (-not $Loop) {
+        break
     }
 
-    git rev-parse --verify refs/remotes/origin/main *> $null
-    if ($LASTEXITCODE -eq 0) {
-        git pull --rebase origin main
-        if ($LASTEXITCODE -ne 0) {
-            throw "git pull --rebase failed."
-        }
-    }
-
-    git push -u origin main
-    if ($LASTEXITCODE -ne 0) {
-        throw "git push failed."
-    }
-
-    Write-Log "Autosave completed."
-}
-catch {
-    Write-Log "ERROR: $($_.Exception.Message)"
-    throw
+    Write-Output "AUTO_SAVE_READY"
+    Start-Sleep -Seconds 60
 }
