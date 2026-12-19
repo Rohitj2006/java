@@ -15,9 +15,7 @@
       ],
       "isBackground": true,
       "problemMatcher": [],
-      "runOptions": {
-        "runOn": "folderOpen"
-      }
+      "runOptions": {}
     }
   ]
 }
