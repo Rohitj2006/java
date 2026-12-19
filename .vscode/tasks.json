@@ -10,8 +10,10 @@
         "-ExecutionPolicy",
         "Bypass",
         "-File",
-        "${workspaceFolder}\\auto_push.ps1"
+        "${workspaceFolder}\\auto_push.ps1",
+        "-Loop"
       ],
+      "isBackground": true,
       "problemMatcher": [],
       "runOptions": {
         "runOn": "folderOpen"
