@@ -6,6 +6,7 @@ public class C_VARIABLES {
        boolean d = true ;
        char e = 4; // char can be any thing symbols , alphanum  values anything
         
-       
+    // Here a b c d e are variables we can modify their value
+ 
     }
 }
