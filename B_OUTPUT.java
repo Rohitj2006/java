@@ -1,6 +1,6 @@
 
 
-public class B_variables_datatype{
+public class B_OUTPUT{
     public static void main(String[] args){
 //    FOR OUTPUT
 System.out.print("hello world");
