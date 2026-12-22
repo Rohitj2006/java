@@ -9,5 +9,6 @@ public class C_VARIABLES {
     // Here a b c d e are variables we can modify their value
     // Here int float long double string boolen etc are the datatypes
 
-        sc.close()}
+        
+    }
 }
