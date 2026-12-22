@@ -4,6 +4,8 @@ public class C_VARIABLES {
        float b = 10.56f;
        String c = "Raja";
        boolean d = true ;
-       char e = 4; // char can be any thing symbols , alp
+       char e = 4; // char can be any thing symbols , alphanum  values anything
+        
+       
     }
 }
