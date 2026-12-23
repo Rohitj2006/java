@@ -6,6 +6,14 @@ public class G_switch {
         int a = sc.nextInt();
         int b = sc.nextInt();
         int c = sc.nextInt();
-        if
+        if( a == 1){
+            System.out.println("Hello")
+        }
+        else if( b == 1){
+            System.out.println("Hello")
+        }
+        if( a == 1){
+            System.out.println("Hello")
+        }
     }
 }
