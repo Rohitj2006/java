@@ -11,5 +11,8 @@ public class H_loop{
         for(int i = 0 ; i<=10 ; i++){
             System.out.println(i);
         }
+        //  While loop
+        int i = 0;
+        while()
     }
 }
