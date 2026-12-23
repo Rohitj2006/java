@@ -14,7 +14,11 @@ public class G_switch {
         // }
 
         // This can be also wrriten as 
-        switch:
-        case
+        switch(a){
+            case 1: System.out.print("Hello");
+
+
+        }
+         
     }
 }
