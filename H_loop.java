@@ -19,9 +19,10 @@ public class H_loop{
         }
 
         // Do while
-        int i = 0; 
+        int j = 0; 
         do { 
-            print i
-        } while (true);
+            System.out.println(j);
+            j++;
+        } while (j<=10);
     }
 }
