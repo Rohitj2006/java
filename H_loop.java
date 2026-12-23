@@ -5,7 +5,7 @@ public class H_loop{
         Scanner sc = new Scanner(System.in);
          
         // For loop
-        for(int i = 0 ; i<=5 ; i++){
+        for(int i = 0 ; i<5 ; i++){
             System.out.println("Hello world");
         }
     }
