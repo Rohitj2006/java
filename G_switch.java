@@ -16,6 +16,10 @@ public class G_switch {
         // This can be also wrriten as 
         switch(a){
             case 1: System.out.print("Hello");
+            break;
+            case 2 : System.out.print("Namaste");
+            break;
+            case 3 : System.out.print("Bonjour");
 
 
         }
