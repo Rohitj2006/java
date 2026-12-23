@@ -17,5 +17,11 @@ public class H_loop{
             System.out.println(i);
             i++ ;
         }
+
+        // Do while
+        int i = 0; 
+        do { 
+            print i
+        } while (true);
     }
 }
