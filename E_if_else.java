@@ -7,7 +7,7 @@ public class E_if_else {
        if(x%2 == 0){
         System.out.println("Even");
        }else{
-        syso    
+        System.out.println("ODD");
        }
     }
 }
