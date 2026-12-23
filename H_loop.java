@@ -13,6 +13,9 @@ public class H_loop{
         }
         //  While loop
         int i = 0;
-        while()
+        while(i<11){
+            System.out.println(i);
+            i++ ;
+        }
     }
 }
