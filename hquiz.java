@@ -10,7 +10,11 @@ public class hquiz {
         }
         System.out.println(sum);
 
+                // Table 
         int n = sc.nextInt();
-        for(int i = 1 ; i<)
+        int table = 0;
+        for(int i = 1 ; i<= 10 ; i++){
+            
+        }
     }
 }
