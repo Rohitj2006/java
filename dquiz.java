@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class D1quiz {
+public class dquiz {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
