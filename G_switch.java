@@ -21,7 +21,7 @@ public class G_switch {
             break;
             case 3 : System.out.print("Bonjour");
             break;
-            default : system.out.print
+            default : System.out.print("Invalid button");
            }
          
     }

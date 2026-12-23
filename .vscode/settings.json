@@ -1,5 +1,6 @@
 {
   "files.autoSave": "afterDelay",
   "files.autoSaveDelay": 1000,
-  "task.allowAutomaticTasks": "off"
+  "task.allowAutomaticTasks": "off",
+  "java.debug.settings.onBuildFailureProceed": true
 }
