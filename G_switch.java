@@ -20,9 +20,9 @@ public class G_switch {
             case 2 : System.out.print("Namaste");
             break;
             case 3 : System.out.print("Bonjour");
-
-
-        }
+            break;
+            default : system.out.print
+           }
          
     }
 }
