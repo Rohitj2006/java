@@ -1,5 +1,5 @@
 import java.util.*;
-public class problem8{
+public class h_problem8{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
