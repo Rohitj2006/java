@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class h0_quiz {
+public class H0_quiz {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         // int sum = 0;
