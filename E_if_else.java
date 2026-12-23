@@ -8,7 +8,7 @@ public class E_if_else {
         System.out.println("Even");
        }else{
         System.out.println("ODD");
-       }
+     }
        sc.close();
     }
 }
