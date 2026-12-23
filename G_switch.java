@@ -12,7 +12,9 @@ public class G_switch {
             System.out.println("Namaste");
         }
         else if( a == 3){
-            System.out.println("Bonzoil")
+            System.out.println("Bonjour");
+        }else{
+            System.out.println("Invalid button");
         }
     }
 }
