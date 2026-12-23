@@ -1,3 +1,7 @@
+import java.util.Scanner;
+
 public class G_switch {
-    public Static v
+    public static void main(String[] args){
+        Scanner sc = new Scanner()
+    }
 }
