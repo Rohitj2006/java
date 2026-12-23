@@ -10,6 +10,10 @@ public class E_if_else {
         System.out.println("ODD");
        }
        System.out.println();
+
+       int a = sc.nextInt();
+       int b = sc.nextInt();
+       if(a<b)
        
     }
 }
