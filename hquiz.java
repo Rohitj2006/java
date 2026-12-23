@@ -9,5 +9,8 @@ public class hquiz {
            sum = sum+i;
         }
         System.out.println(sum);
+
+        int n = sc.nextInt();
+        for(int i = 1 ; i<)
     }
 }
