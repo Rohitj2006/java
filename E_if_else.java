@@ -9,6 +9,6 @@ public class E_if_else {
        }else{
         System.out.println("ODD");
        }
-       
+       sc.close();
     }
 }
