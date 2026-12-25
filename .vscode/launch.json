@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "J_exercise_c",
+            "request": "launch",
+            "mainClass": "J_exercise_c",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
             "name": "J_exercise_b",
             "request": "launch",
             "mainClass": "J_exercise_b",
