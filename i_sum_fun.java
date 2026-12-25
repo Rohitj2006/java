@@ -11,8 +11,8 @@ public class i_sum_fun{
         int a = sc.nextInt();
         int b = sc.nextInt();
 
-       int sum = calculatesum(a,b);
-       System.out.println(sum);
+       int sum = calculatesum(a, b);
+       System.out.println("Sumsum);
     }
 
 }
