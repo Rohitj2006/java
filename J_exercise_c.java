@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class J_exercise_c {
     public static int Findgreater(int a , int b){
         if(a>b){
-            return ("A is greatera;
+            return(a);
         }else{
             return b;
         }
@@ -15,7 +15,7 @@ public class J_exercise_c {
         int a = sc.nextInt();
         int b = sc.nextInt();
 
-        System.out.println(Findgreater(a, b));
+        System.out.println("Greater no is "+Findgreater(a, b));
 
     }
 }
