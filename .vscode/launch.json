@@ -4,7 +4,13 @@
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
-    
+        {
+            "type": "java",
+            "name": "i_mul_fun",
+            "request": "launch",
+            "mainClass": "i_mul_fun",
+            "projectName": "java_72e8cc1b"
+        },
         {
             "type": "java",
             "name": "Current File",
