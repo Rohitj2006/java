@@ -10,6 +10,6 @@ public class i_fact_function {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
 
-        System.out.println(calculatefact)
+        System.out.println(calculateFact(a));
     }
 }
