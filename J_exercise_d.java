@@ -1,7 +1,13 @@
+import java.util.Scanner;
+
 public class J_exercise_d {
     public static int calCircumference(int r){
         int c = ( 2*3.14*r );
 
         return c;
     }
-}pub
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r = sc.nextInt();
+    }
+}
