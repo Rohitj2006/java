@@ -11,6 +11,6 @@ public class J_exercise_a {
         int b = sc.nextInt();
         int c = sc.nextInt();
 
-        FindA
+        FindAvg(a, b, c);
     }
 }
