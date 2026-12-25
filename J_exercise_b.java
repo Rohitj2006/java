@@ -1,3 +1,4 @@
+import java.util.*;
 public class J_exercise_b {
     public static void Odd_sum(int n){
         int sum = 0;
@@ -7,6 +8,10 @@ public class J_exercise_b {
         System.out.println(sum);
     return;
  } public static void main(String[] args) {
-     Scanner sc = new Sc
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+
+    FindAvg(n);
+
  }
 }
