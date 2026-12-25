@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "i_table",
+            "request": "launch",
+            "mainClass": "i_table",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
             "name": "i_evenfun",
             "request": "launch",
             "mainClass": "i_evenfun",
