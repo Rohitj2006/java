@@ -11,7 +11,7 @@ public class J_exercise_b {
     Scanner sc = new Scanner(System.in);
     int n = sc.nextInt();
 
-    FindAvg(n);
+    Odd_sum(n);
 
  }
 }
