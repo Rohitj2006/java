@@ -1,14 +1,16 @@
 import java.util.Scanner;
 
 public class i_fact_function {
-    public static int calculateFact( int a){
+    public static void  calculateFact( int a){
         if(a<0){
-            return ;
+            return;
         }
             int fact = 1;
             for(int i = a ; i>=1 ; i--){
-                fact = fact*i
+                fact = fact*i;
             }
+            System.out.println(fact);
+            
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
