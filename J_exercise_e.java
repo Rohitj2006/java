@@ -1,5 +1,10 @@
 public class J_exercise_e {
-    public static void D {
+    public static void Age(int a) {
+        if(a>18){
+            System.out.println("Eligible");
+        }else if (a>0){
+            
+        }
         
     }
 }
