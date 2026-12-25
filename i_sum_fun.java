@@ -12,7 +12,7 @@ public class i_sum_fun{
         int b = sc.nextInt();
 
        int sum = calculatesum(a, b);
-       System.out.println("Sumsum);
+       System.out.println("Sum of two numbers is : "+sum);
     }
 
 }
