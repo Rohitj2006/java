@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class J_exercise_h {
     public static void XpowerY(int x, int n ) {
-        System.out.println(xn);
+        System.out.println(Math.pow(x, n));
         return;
     }
     public static void main(String[] args) {
