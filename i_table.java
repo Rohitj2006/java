@@ -12,6 +12,6 @@ public class i_table {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
 
-        printTable(a);
+        System.out.println(printTable(a));
     }
 }
