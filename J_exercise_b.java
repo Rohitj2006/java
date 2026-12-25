@@ -1,11 +1,12 @@
 public class J_exercise_b {
     public static void Odd_sum(int n){
+        int sum = 0;
         for(int i = 1 ; i<=(2*n-1) ; i++){
-            System.out.println(i+i);
-
+             sum = i+i;
         }   
+        System.out.println(sum);
     return;
  } public static void main(String[] args) {
-     Scanner sc = new
+     Scanner sc = new Sc
  }
 }
