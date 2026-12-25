@@ -5,7 +5,10 @@ public class i_fact_function {
         if(a<0){
             return ;
         }
-            return (a*calculateFact(a-1));
+            int fact = 1;
+            for(int i = a ; i>=1 ; i--){
+                fact = fact*i
+            }
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
