@@ -1,0 +1,211 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+    
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "A_firstclass",
+            "request": "launch",
+            "mainClass": "A_firstclass",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "B_OUTPUT",
+            "request": "launch",
+            "mainClass": "B_OUTPUT",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "C_VARIABLES",
+            "request": "launch",
+            "mainClass": "C_VARIABLES",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "D_input_in",
+            "request": "launch",
+            "mainClass": "D_input_in",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "E_if_else",
+            "request": "launch",
+            "mainClass": "E_if_else",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "F_if_elseif_else",
+            "request": "launch",
+            "mainClass": "F_if_elseif_else",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "G_switch",
+            "request": "launch",
+            "mainClass": "G_switch",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "H_loop",
+            "request": "launch",
+            "mainClass": "H_loop",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "H_quiz",
+            "request": "launch",
+            "mainClass": "H_quiz",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "I_functions",
+            "request": "launch",
+            "mainClass": "I_functions",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "dquiz",
+            "request": "launch",
+            "mainClass": "dquiz",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem1",
+            "request": "launch",
+            "mainClass": "h_problem1",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem10",
+            "request": "launch",
+            "mainClass": "h_problem10",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem11",
+            "request": "launch",
+            "mainClass": "h_problem11",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem12",
+            "request": "launch",
+            "mainClass": "h_problem12",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem13",
+            "request": "launch",
+            "mainClass": "h_problem13",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem14",
+            "request": "launch",
+            "mainClass": "h_problem14",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem15",
+            "request": "launch",
+            "mainClass": "h_problem15",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem16",
+            "request": "launch",
+            "mainClass": "h_problem16",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem2",
+            "request": "launch",
+            "mainClass": "h_problem2",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem3",
+            "request": "launch",
+            "mainClass": "h_problem3",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem4",
+            "request": "launch",
+            "mainClass": "h_problem4",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem5",
+            "request": "launch",
+            "mainClass": "h_problem5",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem6",
+            "request": "launch",
+            "mainClass": "h_problem6",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem7",
+            "request": "launch",
+            "mainClass": "h_problem7",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem8",
+            "request": "launch",
+            "mainClass": "h_problem8",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "h_problem9",
+            "request": "launch",
+            "mainClass": "h_problem9",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "i_sum_fun",
+            "request": "launch",
+            "mainClass": "i_sum_fun",
+            "projectName": "java_72e8cc1b"
+        }
+    ]
+}
