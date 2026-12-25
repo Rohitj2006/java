@@ -10,12 +10,12 @@ public class i_fact_function {
                 fact = fact*i;
             }
             System.out.println(fact);
-            
+            return;
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
 
-        System.out.println(calculateFact(a));
+        calculateFact(a);
     }
 }
