@@ -3,6 +3,9 @@ public class J_exercise_e {
         if(a>18){
             System.out.println("Eligible");
         }else if (a>0){
+            System.out.println("Invalid age");
+        }else{
+            System.out.println("NOTNEligible");
             
         }
         
