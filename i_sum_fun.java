@@ -2,8 +2,8 @@ import java.util.*;
 public class i_sum_fun{
     public static int sum(int a , int b){
         int sum = a + b ;
-        System.out.print(sum);
-        return 0 ;
+        
+        return sum ;
     }
 
     public static void main(String args[]){
@@ -11,7 +11,8 @@ public class i_sum_fun{
         int a = sc.nextInt();
         int b = sc.nextInt();
 
-        sum(sum);
+       int sum = sum(a,b);
+       System.out.println(sum);
     }
 
 }
