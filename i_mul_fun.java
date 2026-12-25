@@ -11,5 +11,7 @@ public class i_mul_fun {
         int a = sc.nextInt();
         int b = sc.nextInt();
 
-        int mul     }
+        int mul = calculatemultiplication(a, b);
+        System.out.pri
+        }
 }
