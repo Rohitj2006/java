@@ -1,7 +1,9 @@
 public class J_exercise_c {
-    public static void greater(int a , int b){
+    public static int Findgreater(int a , int b){
         if(a>b){
-            re
+            return a;
+        }else{
+            return b;
         }
         
     }
