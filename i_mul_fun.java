@@ -11,6 +11,6 @@ public class i_mul_fun {
         int b = sc.nextInt();
 
         
-        System.out.println("prpduct of two no is : ") ;
+        System.out.println("prpduct of two no is : "+calculatemultiplication(a, b)) ;
         }
 }
