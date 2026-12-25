@@ -1,7 +1,8 @@
 import java.util.*;
 public class i_sum_fun{
     public static void sum(int sum){
-        System.out.print(a+b);
+        int sum = a + b ;
+        System.out.print(sum);
         return ;
     }
 
