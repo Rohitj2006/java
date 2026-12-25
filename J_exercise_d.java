@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class J_exercise_d {
     public static int calCircumference(int r){
-        int c = ( 2*3.14*r );
+         int c = ( 2*3.14*r );
 
         return c;
     }
@@ -10,6 +10,6 @@ public class J_exercise_d {
         Scanner sc = new Scanner(System.in);
         int r = sc.nextInt();
 
-        System.out.println("Circumference of the circle is :");
+        System.out.println("Circumference of the circle is : "+ calCircumference(r));
     }
 }
