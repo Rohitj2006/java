@@ -1,6 +1,6 @@
 import java.util.*;
 public class i_sum_fun{
-    public static int sum(int a , int b){
+    public static int calculatesum(int a , int b){
         int sum = a + b ;
         
         return sum ;
@@ -11,7 +11,7 @@ public class i_sum_fun{
         int a = sc.nextInt();
         int b = sc.nextInt();
 
-       int sum = sum(a,b);
+       int sum = calculatesum(a,b);
        System.out.println(sum);
     }
 
