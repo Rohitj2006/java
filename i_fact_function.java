@@ -1,3 +1,5 @@
 public class i_fact_function {
-    public static int 
+    public static int calculateFact( int a){
+        if(a == 1)
+    }
 }
